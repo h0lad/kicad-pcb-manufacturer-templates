@@ -4,7 +4,7 @@ KiCad project template matching **AISLER's 6-layer 35 µm copper, ENIG** design 
 and published stackup. Based on AISLER's official template ([github.com/AislerHQ/aisler-support](https://github.com/AislerHQ/aisler-support)).
 35 µm copper on all layers, **ENIG** finish (Ni 4–7 µm, Au 0.05–0.1 µm), FR-4
 (1080/2116 prepreg + FR-4 core), **Peters Elpemer AS 2467 SM-DG** soldermask (Dk 3.7).
-Symmetric 2-core build. (July 2025.)
+Symmetric 2-core build. (December 2026.)
 
 Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
 
@@ -54,9 +54,9 @@ Value = template setting. Spec ref = AISLER design-rules page. `[dru]` = custom 
 
 | Constraint / where set        | Value    | AISLER spec ref                  | Spec value |
 |-------------------------------|----------|----------------------------------|------------|
-| Min track width (global)      | 0.125 mm | min. tracewidth                  | 0.125 mm   |
-| Min clearance (global)        | 0.125 mm | min. spacing copper/copper       | 0.125 mm   |
-| Min via diameter (global)     | 0.45 mm  | min. via diameter (→ 0.25 drill) | 0.25 mm*   |
+| Min track width (global)      | 0.10 mm  | min. tracewidth                  | 0.10 mm    |
+| Min clearance (global)        | 0.10 mm  | min. spacing copper/copper       | 0.10 mm    |
+| Min via diameter (global)     | 0.45 mm  | 0.20 drill + 2×0.10 ring         | 0.40 mm*   |
 | Min via annular ring (global) | 0.10 mm  | min. via annular ring            | 0.10 mm    |
 | Min PTH drill (global)        | 0.25 mm  | min. PTH drill (>0.45 = PTH)     | 0.50 mm*   |
 | PTH annular ring (global)     | 0.30 mm  | min. PTH annular ring            | 0.30 mm    |
@@ -70,7 +70,8 @@ Value = template setting. Spec ref = AISLER design-rules page. `[dru]` = custom 
 | Silk to pad (global)          | 0.125 mm | min. spacing silkscreen/pad      | 0.125 mm   |
 
 \*PTH drill floor 0.5 mm in spec, but drills up to 0.45 mm count as vias
-(0.25 mm min); 0.45–0.5 mm is the boundary AISLER enlarges for plating.
+(AISLER allows 0.20 for 6L/8L; this template keeps 0.25 for margin); 0.45–0.5 mm is
+the boundary AISLER enlarges for plating.
 
 ## Custom rules (.kicad_dru)
 
@@ -81,7 +82,7 @@ Value = template setting. Spec ref = AISLER design-rules page. `[dru]` = custom 
 
 ## Track width presets
 
-0.125 (min) — 0.15 — 0.2 — 0.25 — 0.3 — 0.4 — 0.5 — 0.8 — 1.0 — 1.5 — 2.0 mm
+0.10 (min) — 0.125 — 0.15 — 0.2 — 0.25 — 0.3 — 0.4 — 0.5 — 0.8 — 1.0 — 1.5 — 2.0 mm
 
 ## Via presets
 
@@ -95,7 +96,7 @@ Value = template setting. Spec ref = AISLER design-rules page. `[dru]` = custom 
 ## Net classes
 
 - Default 0.15/0.15 mm, via 0.6/0.3
-- Signal_Fine 0.125/0.125 mm (manufacturing minimum), via 0.45/0.25
+- Signal_Fine 0.10/0.10 mm (manufacturing minimum), via 0.45/0.25
 - Power 0.5/0.2 mm, via 0.8/0.4
 - HighCurrent 1.0/0.25 mm, via 1.2/0.6
 

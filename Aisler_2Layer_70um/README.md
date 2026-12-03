@@ -4,7 +4,7 @@ KiCad project template matching **AISLER's 2-layer 70 µm (2 oz) copper, ENIG**
 design rules. Based on AISLER's official template ([github.com/AislerHQ/aisler-support](https://github.com/AislerHQ/aisler-support)).
 70 µm copper on both sides, **ENIG** finish (Ni 4–7 µm, Au 0.05–0.1 µm), Panasonic
 laminate with **Peters Elpemer AS 2467 SM-DG** soldermask (Dk 3.7). Heavier copper
-means coarser track/space rules than the 35 µm variant. (July 2025.)
+means coarser track/space rules than the 35 µm variant. (December 2026.)
 
 Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
 
@@ -38,7 +38,7 @@ Value = template setting. Spec ref = AISLER design-rules page. `[dru]` = custom 
 |-------------------------------|----------|----------------------------------|------------|
 | Min track width (global)      | 0.175 mm | min. tracewidth                  | 0.175 mm   |
 | Min clearance (global)        | 0.175 mm | min. spacing copper/copper       | 0.175 mm   |
-| Min via diameter (global)     | 0.45 mm  | min. via diameter (→ 0.25 drill) | 0.25 mm*   |
+| Min via diameter (global)     | 0.60 mm  | 0.25 drill + 2×0.175 ring        | 0.60 mm*   |
 | Min via annular ring (global) | 0.175 mm | min. via annular ring            | 0.175 mm   |
 | Min PTH drill (global)        | 0.25 mm  | min. PTH drill (>0.45 = PTH)     | 0.50 mm*   |
 | PTH annular ring (global)     | 0.30 mm  | min. PTH annular ring            | 0.30 mm    |
@@ -69,15 +69,15 @@ Value = template setting. Spec ref = AISLER design-rules page. `[dru]` = custom 
 
 | Preset      | Pad/Drill   | Use                              |
 |-------------|-------------|----------------------------------|
-| 0.45 / 0.25 | **minimum** | fine signal, high density        |
-| 0.60 / 0.30 | default     | general signal                   |
+| 0.60 / 0.25 | **minimum** | fine signal, high density        |
+| 0.65 / 0.30 | default     | general signal                   |
 | 0.80 / 0.40 | power       | ~0.7 A each, stitch in groups    |
 | 1.20 / 0.60 | high current / thermal | |
 
 ## Net classes
 
-- Default 0.20/0.175 mm, via 0.6/0.3
-- Signal_Fine 0.175/0.175 mm (70 µm minimum), via 0.45/0.25
+- Default 0.20/0.175 mm, via 0.65/0.3
+- Signal_Fine 0.175/0.175 mm (70 µm minimum), via 0.6/0.25
 - Power 0.5/0.2 mm, via 0.8/0.4
 - HighCurrent 1.0/0.25 mm, via 1.2/0.6
 

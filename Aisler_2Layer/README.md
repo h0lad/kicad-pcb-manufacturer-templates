@@ -5,7 +5,7 @@ Based on AISLER's official template ([github.com/AislerHQ/aisler-support](https:
 35 µm copper on both sides, **ENIG** finish (Ni 4–7 µm, Au 0.05–0.1 µm), Panasonic
 laminate with **Peters Elpemer AS 2467 SM-DG** soldermask (Dk 3.7). Constraints
 match the published design-rules page so a design that passes DRC stays within
-AISLER's manufacturing capabilities. (July 2025.)
+AISLER's manufacturing capabilities. (December 2026.)
 
 Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
 
@@ -39,7 +39,7 @@ Value = template setting. Spec ref = AISLER design-rules page. `[dru]` = custom 
 |-------------------------------|----------|----------------------------------|------------|
 | Min track width (global)      | 0.125 mm | min. tracewidth                  | 0.125 mm   |
 | Min clearance (global)        | 0.125 mm | min. spacing copper/copper       | 0.125 mm   |
-| Min via diameter (global)     | 0.45 mm  | min. via diameter (→ 0.25 drill) | 0.25 mm*   |
+| Min via diameter (global)     | 0.45 mm  | 0.25 drill + 2×0.10 ring         | 0.45 mm    |
 | Min via annular ring (global) | 0.10 mm  | min. via annular ring            | 0.10 mm    |
 | Min PTH drill (global)        | 0.25 mm  | min. PTH drill (>0.45 = PTH)     | 0.50 mm*   |
 | PTH annular ring (global)     | 0.30 mm  | min. PTH annular ring            | 0.30 mm    |

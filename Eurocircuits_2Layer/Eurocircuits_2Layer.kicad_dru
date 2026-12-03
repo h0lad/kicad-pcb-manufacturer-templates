@@ -4,35 +4,40 @@
 # Eurocircuits STANDARD pool 2-layer, pattern class 6 / drill class C
 # eurocircuits.com/technical-guidelines classification
 
-# OAR (outer annular ring) 0.125 mm -- global via annular handles vias;
-# component/PTH pads keep >= OAR from toolsize
+# OAR (outer annular ring): EC 0.125 mm
+# EC OAR 0.125 is measured from TOOLSIZE (= final hole + 0.1 mm);
+# KiCad measures from the finished hole, so add 0.05 mm.
 (rule "PTH annular ring (OAR)"
 	(condition "A.Pad_Type == 'Through-hole'")
-	(constraint annular_width (min 0.125mm)))
+	(constraint annular_width (min 0.175mm)))
 
-# IPI: hole edge to nearest copper, min IAR+0.075, floor 0.2 mm
+# IPI: hole edge to nearest copper
+# EC IPI 0.20 is from TOOLSIZE; KiCad is from the finished hole (+0.05).
 (rule "IPI hole to copper"
 	(condition "A.Type == 'Via' || A.Pad_Type == 'Through-hole'")
-	(constraint hole_clearance (min 0.2mm)))
+	(constraint hole_clearance (min 0.25mm)))
 
-# Drill-to-drill 0.25 mm (toolsize edge to edge)
+# Drill-to-drill
+# EC drill spacing 0.25 between TOOLSIZE edges; both tools are +0.1 mm,
+# so the finished-hole spacing is 0.35 mm.
 (rule "Drill spacing"
 	(condition "(A.Type == 'Via' || A.Pad_Type == 'Through-hole') && (B.Type == 'Via' || B.Pad_Type == 'Through-hole')")
-	(constraint hole_to_hole (min 0.25mm)))
+	(constraint hole_to_hole (min 0.35mm)))
 
 # NPTH connected pads: recommend 0.30 mm annular ring
 (rule "NPTH annular ring"
 	(condition "A.Pad_Type == 'NPTH, mechanical'")
 	(constraint annular_width (min 0.3mm)))
 
-# Copper to routed edge 0.25 mm
+# Routed boards: 0.25 mm outer, 0.40 mm inner (V-cut: 0.45 mm)
 (rule "Copper to board edge"
+	(layer outer)
 	(condition "A.Type == 'Track' || A.Type == 'Zone'")
 	(constraint edge_clearance (min 0.25mm)))
 
-# Silkscreen 0.15 mm line, 1.0 mm text; silk layers only
+# Silkscreen 0.10 mm line, 1.0 mm text; silk layers only
 (rule "Silkscreen minimums"
 	(layer outer)
 	(condition "A.Type == 'Text' && (A.Layer == 'F.Silkscreen' || A.Layer == 'B.Silkscreen')")
-	(constraint text_thickness (min 0.15mm))
+	(constraint text_thickness (min 0.10mm))
 	(constraint text_height (min 1.0mm)))

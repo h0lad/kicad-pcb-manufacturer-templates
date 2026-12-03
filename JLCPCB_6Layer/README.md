@@ -5,7 +5,7 @@ Standard 6-layer **1.6 mm** FR-4, **JLC06161H-3313** stackup, **1oz outer /
 (POFV)** — no extra cost for filled and capped vias. Refer to the
 [JLCPCB Capabilities](https://jlcpcb.com/capabilities/pcb-capabilities) page and
 [order page](https://cart.jlcpcb.com/quote) for current specifications and
-pricing. Values pulled July 2026.
+pricing. Values pulled December 2026.
 
 Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
 

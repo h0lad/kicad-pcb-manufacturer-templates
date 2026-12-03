@@ -6,7 +6,7 @@ TG135 laminate used for 1–6 layer standard. Includes **free ENIG** and **free
 via-in-pad (POFV)**. Refer to the
 [JLCPCB Capabilities](https://jlcpcb.com/capabilities/pcb-capabilities) page and
 [order page](https://cart.jlcpcb.com/quote) for current specifications and
-pricing. Values pulled July 2026.
+pricing. Values pulled December 2026.
 
 Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
 

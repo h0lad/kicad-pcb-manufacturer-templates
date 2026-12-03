@@ -5,7 +5,7 @@ S63 -- bare copper, no post-processing, **tool-tiered** rules that keep routing
 generous everywhere and tighten to a single **0.2 mm universal-cutter** pass only
 where a fine-pitch part forces it. Constraints are grounded in LPKF's published
 tool data and cross-checked against university/fab-lab practice; see
-[Sources](#sources). (July 2026.)
+[Sources](#sources). (December 2026.)
 
 Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
 
@@ -49,7 +49,7 @@ Driver = what sets the value. `[dru]` = enforced in `.kicad_dru`.
 |-------------------------------|--------------|-------------------------------|
 | Min track / clearance (global)| 0.15 mm      | micro cutter, held clear of the 0.1 mm cliff |
 | Min component drill (global)  | 0.40 mm      | rivet-safe hole (drills go to 0.2 mm) |
-| Min via pad / drill (global)  | 1.5 / 0.8 mm | rivet flange + robust drill   |
+| Min via pad / drill (global)  | 1.6 / 0.8 mm | rivet flange + robust drill   |
 | Min annular ring (global)     | 0.40 mm      | unplated, ±0.02 mm registration |
 | Hole-to-hole `[dru]`          | 0.60 mm      | two-sided soldering           |
 | Copper to edge (global)       | 0.50 mm      | contour router                |
@@ -75,7 +75,7 @@ failures begin at that limit.
 
 | Preset      | Pad / Drill | Use                           |
 |-------------|-------------|-------------------------------|
-| 1.5 / 0.8   | **default** | general signal, one rivet     |
+| 1.6 / 0.8   | **default** | general signal, one rivet     |
 | 1.8 / 1.0   | power       | larger flange for higher current |
 | 2.2 / 1.2   | high current | maximum rivet size           |
 
@@ -88,9 +88,9 @@ Tiered by cutter -- pick the coarsest class the layout allows:
 
 | Class         | Track / Clear | Via      | Use                                          |
 |---------------|---------------|----------|----------------------------------------------|
-| Default       | 0.4 / 0.4     | 1.5/0.8  | general routing, single-pass safe            |
-| Signal\_Fine  | 0.2 / 0.2     | 1.5/0.8  | **one universal-cutter pass**; use for 0.5 mm-pitch QFN |
-| Signal\_Micro | 0.15 / 0.15   | 1.5/0.8  | micro cutter, per-job calibration, may need multiple passes |
+| Default       | 0.4 / 0.4     | 1.6/0.8  | general routing, single-pass safe            |
+| Signal\_Fine  | 0.2 / 0.2     | 1.6/0.8  | **one universal-cutter pass**; use for 0.5 mm-pitch QFN |
+| Signal\_Micro | 0.15 / 0.15   | 1.6/0.8  | micro cutter, per-job calibration, may need multiple passes |
 | Power         | 0.8 / 0.5     | 1.8/1.0  | moderate current                              |
 | HighCurrent   | 1.5 / 0.6     | 2.2/1.2  | max rivet size                                |
 

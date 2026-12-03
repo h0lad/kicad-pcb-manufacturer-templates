@@ -1,23 +1,56 @@
 # Beta LAYOUT PCB-POOL 8-Layer (ENIG) KiCad Template
 
 KiCad project template for **Beta LAYOUT's PCB-POOL service**, an 8-layer FR4 board at
-1.55 mm (+/-0.13), **ENIG** surface finish (Ni 4-8 um / Au 0.07 +/-0.01 um). Rules
+1.6 mm nominal (1.56 mm build), **ENIG** surface finish (Ni 4-8 um / Au 0.07 +/-0.01 um). Rules
 target the "Abstaende und Breiten" ENIG-minimal column of the Beta specification
-page: <https://de.beta-layout.com/leiterplatten/infos/spezifikationen/>. (July 2026.)
+page: <https://de.beta-layout.com/leiterplatten/infos/spezifikationen/>. (December 2026.)
 
 Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
 
 ## Installation
 
 Copy the `Beta_8Layer/` directory into your user template path, then
-File -> New Project from Template -> User Templates:
+File → New Project from Template → User Templates:
 
 ```
 Linux:   ~/.local/share/kicad/10.0/template/
 Windows: %USERPROFILE%\Documents\KiCad\10.0\template\
 ```
 
-## Global DRC constraints (Board Setup -> Constraints)
+## Stackup (Beta PCB-POOL 8L, 1.6 mm, S1000-2)
+
+Beta publishes 8-layer builds on S1000-2 (Tg 170 C) and S1141-2 (Tg 135 C). This is
+the published 1.6 mm, 35 µm S1000-2 build. Dk values are approximations for an
+impedance pre-check; confirm the exact laminate data with Beta before an
+impedance-controlled order.
+
+| Layer   | Construction | Thickness | Dk @ 1 GHz |
+|---------|--------------|----------:|-----------:|
+| F.Cu    | 35 um        | 0.035 mm  |            |
+| Prepreg | 2116         | 0.114 mm  | 4.45       |
+| In1.Cu  | 35 um        | 0.035 mm  |            |
+| Core    | FR-4         | 0.20 mm   | 4.67       |
+| In2.Cu  | 35 um        | 0.035 mm  |            |
+| Prepreg | 2x2116       | 0.228 mm  | 4.45       |
+| In3.Cu  | 35 um        | 0.035 mm  |            |
+| Core    | FR-4         | 0.20 mm   | 4.67       |
+| In4.Cu  | 35 um        | 0.035 mm  |            |
+| Prepreg | 2x2116       | 0.228 mm  | 4.45       |
+| In5.Cu  | 35 um        | 0.035 mm  |            |
+| Core    | FR-4         | 0.20 mm   | 4.67       |
+| In6.Cu  | 35 um        | 0.035 mm  |            |
+| Prepreg | 2116         | 0.114 mm  | 4.45       |
+| B.Cu    | 35 um        | 0.035 mm  |            |
+
+Nominal build ≈ 1.56 mm (Beta specifies 1.6 mm ±0.1 mm).
+
+## Surface
+
+ENIG only: **Ni 4-8 um / Au 0.07 +/-0.01 um**. ENIG enables 0.10 mm track/space and
+0.10 mm via ring. Beta also offers HAL, but switching to HAL requires loosening
+minimum track/space to 0.30 mm and adjusting the DRC rules.
+
+## Global DRC constraints (Board Setup → Constraints)
 
 Value = template setting. Spec ref = letter code on the Beta spec page
 ("Abstaende und Breiten", ENIG minimal). `[dru]` = enforced in `.kicad_dru`.
@@ -64,7 +97,7 @@ Value = template setting. Spec ref = letter code on the Beta spec page
 | 1.2 / 0.6   | high current | heavy-current / thermal      |
 
 Component/through-hole drills >0.49 mm need a 0.20 mm annular ring (enforced in
-`.kicad_dru`), so a 0.50 mm hole -> pad >= 0.90 mm.
+`.kicad_dru`), so a 0.50 mm hole → pad >= 0.90 mm.
 
 ## Net classes
 
@@ -75,38 +108,6 @@ Harmonized classes (clamped to Beta's ENIG floor):
 - **Power** 0.5/0.2 mm, via 0.8/0.4
 - **HighCurrent** 1.0/0.25 mm, via 1.2/0.6
 
-## Stackup (8L, ~1.6 mm, ISOLA DE104, derived)
-
-Material: **ISOLA DE104** (Tg 135 C), Dk at 1 GHz from the DE104 datasheet.
-
-**Beta publishes no 8-layer stackup.** This is a symmetric build from ISOLA DE104
-prepreg/core blocks (2116, 7628) summing to ~1.6 mm. Confirm with Beta before an
-impedance-controlled order.
-
-| Layer   | Construction | Thickness | Dk @ 1 GHz |
-|---------|--------------|----------:|-----------:|
-| F.Cu    | 35 um        | 0.035 mm  |            |
-| Prepreg | 2116         | 0.12 mm   | 4.45       |
-| In1.Cu  | 35 um        | 0.0152 mm |            |
-| Core    | 2x7628       | 0.25 mm   | 4.67       |
-| In2.Cu  | 35 um        | 0.0152 mm |            |
-| Prepreg | 7628         | 0.20 mm   | 4.56       |
-| In3.Cu  | 35 um        | 0.0152 mm |            |
-| Core    | 2x7628       | 0.25 mm   | 4.67       |
-| In4.Cu  | 35 um        | 0.0152 mm |            |
-| Prepreg | 7628         | 0.20 mm   | 4.56       |
-| In5.Cu  | 35 um        | 0.0152 mm |            |
-| Core    | 2x7628       | 0.25 mm   | 4.67       |
-| In6.Cu  | 35 um        | 0.0152 mm |            |
-| Prepreg | 2116         | 0.12 mm   | 4.45       |
-| B.Cu    | 35 um        | 0.035 mm  |            |
-
-## Surface
-
-ENIG only: **Ni 4-8 um / Au 0.07 +/-0.01 um**. ENIG enables 0.10 mm track/space and
-0.10 mm via ring. Beta also offers HAL, but switching to HAL requires loosening
-minimum track/space to 0.30 mm and adjusting the DRC rules.
-
 ## Not offered (PCB-POOL)
 
 - Blind/buried vias -- through-hole only.
@@ -116,5 +117,5 @@ minimum track/space to 0.30 mm and adjusting the DRC rules.
 ## Sources
 
 - [Beta LAYOUT Leiterplatten Spezifikationen](https://de.beta-layout.com/leiterplatten/infos/spezifikationen/)
-- Beta "Abstaende und Breiten" table, ENIG-minimal column, July 2026.
-- Stackup is derived from ISOLA DE104 datasheet; Beta publishes no official 8L build.
+- Beta "Abstaende und Breiten" table, ENIG-minimal column, December 2026.
+- Beta "Lagenaufbau Multilayer 8 Lagen" 1.6 mm stackup (S1000-2 / S1141-2); Dk values are approximations.

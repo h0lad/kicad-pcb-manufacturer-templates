@@ -12,9 +12,10 @@
 	(constraint hole_to_hole (min 0.5mm)))
 
 # PCBWay min annular ring 0.15 mm (6 mil)
+# 10 mil component-hole ring at 1 oz (6 mil is the via ring only)
 (rule "PTH pad annular ring"
 	(condition "A.Pad_Type == 'Through-hole'")
-	(constraint annular_width (min 0.15mm)))
+	(constraint annular_width (min 0.254mm)))
 
 (rule "PTH hole to track"
 	(condition "A.Pad_Type == 'Through-hole' && B.Type == 'Track'")

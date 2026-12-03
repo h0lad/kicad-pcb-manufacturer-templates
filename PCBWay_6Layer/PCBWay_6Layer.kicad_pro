@@ -117,11 +117,11 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.15,
+        "min_clearance": 0.1524,
         "min_connection": 0.15,
-        "min_copper_edge_clearance": 0.2,
+        "min_copper_edge_clearance": 0.25,
         "min_hole_clearance": 0.2,
-        "min_hole_to_hole": 0.2,
+        "min_hole_to_hole": 0.28,
         "min_microvia_diameter": 0.3,
         "min_microvia_drill": 0.15,
         "min_resolved_spokes": 2,
@@ -129,7 +129,7 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.15,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.15,
+        "min_track_width": 0.1524,
         "min_via_annular_width": 0.15,
         "min_via_diameter": 0.6,
         "solder_mask_to_copper_clearance": 0.0,
@@ -181,10 +181,9 @@
       "track_widths": [
         0.0,
         0.09,
-        0.1,
         0.119,
-        0.15,
         0.151,
+        0.1524,
         0.154,
         0.2,
         0.25,
@@ -226,10 +225,6 @@
         {
           "diameter": 0.0,
           "drill": 0.0
-        },
-        {
-          "diameter": 0.45,
-          "drill": 0.2
         },
         {
           "diameter": 0.6,
@@ -500,7 +495,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.15,
+        "clearance": 0.1524,
         "diff_pair_gap": 0.15,
         "diff_pair_via_gap": 0.15,
         "diff_pair_width": 0.15,
@@ -510,7 +505,7 @@
         "name": "Signal_Fine",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.15,
+        "track_width": 0.1524,
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6

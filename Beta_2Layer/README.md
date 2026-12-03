@@ -3,21 +3,33 @@
 KiCad project template for **Beta LAYOUT's PCB-POOL service**, a 2-layer FR4 board at
 1.55 mm (+/-0.13), **ENIG** surface finish (Ni 4-8 um / Au 0.07 +/-0.01 um). Rules
 target the "Abstaende und Breiten" ENIG-minimal column of the Beta specification
-page: <https://de.beta-layout.com/leiterplatten/infos/spezifikationen/>. (July 2026.)
+page: <https://de.beta-layout.com/leiterplatten/infos/spezifikationen/>. (December 2026.)
 
 Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
 
 ## Installation
 
 Copy the `Beta_2Layer/` directory into your user template path, then
-File -> New Project from Template -> User Templates:
+File → New Project from Template → User Templates:
 
 ```
 Linux:   ~/.local/share/kicad/10.0/template/
 Windows: %USERPROFILE%\Documents\KiCad\10.0\template\
 ```
 
-## Global DRC constraints (Board Setup -> Constraints)
+## Stackup (1.55 mm)
+
+2-layer boards are a single FR4 core. Beta supplies a finished thickness of
+1.55 mm (+/-0.13). No reference plane -- controlled impedance is not practical on
+this service.
+
+## Surface
+
+ENIG only: **Ni 4-8 um / Au 0.07 +/-0.01 um**. ENIG enables 0.10 mm track/space and
+0.10 mm via ring. Beta also offers HAL, but switching to HAL requires loosening
+minimum track/space to 0.30 mm and adjusting the DRC rules.
+
+## Global DRC constraints (Board Setup → Constraints)
 
 Value = template setting. Spec ref = letter code on the Beta spec page
 ("Abstaende und Breiten", ENIG minimal). `[dru]` = enforced in `.kicad_dru`.
@@ -60,7 +72,7 @@ Value = template setting. Spec ref = letter code on the Beta spec page
 | 1.2 / 0.6   | high current | heavy-current / thermal        |
 
 Component/through-hole drills >0.49 mm need a 0.20 mm annular ring (enforced in
-`.kicad_dru`), so a 0.50 mm hole -> pad >= 0.90 mm.
+`.kicad_dru`), so a 0.50 mm hole → pad >= 0.90 mm.
 
 ## Net classes
 
@@ -70,18 +82,6 @@ Harmonized classes (clamped to Beta's ENIG floor):
 - **Signal_Fine** 0.10/0.10 mm (at the ENIG manufacturing floor)
 - **Power** 0.5/0.2 mm, via 0.8/0.4
 - **HighCurrent** 1.0/0.25 mm, via 1.2/0.6
-
-## Stackup (1.55 mm)
-
-2-layer boards are a single FR4 core. Beta supplies a finished thickness of
-1.55 mm (+/-0.13). No reference plane -- controlled impedance is not practical on
-this service.
-
-## Surface
-
-ENIG only: **Ni 4-8 um / Au 0.07 +/-0.01 um**. ENIG enables 0.10 mm track/space and
-0.10 mm via ring. Beta also offers HAL, but switching to HAL requires loosening
-minimum track/space to 0.30 mm and adjusting the DRC rules.
 
 ## Not offered (PCB-POOL)
 
@@ -93,4 +93,4 @@ minimum track/space to 0.30 mm and adjusting the DRC rules.
 ## Sources
 
 - [Beta LAYOUT Leiterplatten Spezifikationen](https://de.beta-layout.com/leiterplatten/infos/spezifikationen/)
-- Beta "Abstaende und Breiten" table, ENIG-minimal column, July 2026.
+- Beta "Abstaende und Breiten" table, ENIG-minimal column, December 2026.
