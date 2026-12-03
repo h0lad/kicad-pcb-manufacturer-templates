@@ -1,0 +1,25 @@
+(version 1)
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+# Multi-CB 35 um standard rules -- Basic Design Rules V2.7 (2025-03/2026-12)
+
+(rule "PTH pad annular ring"
+	(condition "A.Pad_Type == 'Through-hole'")
+	(constraint annular_width (min 0.125mm)))
+
+(rule "PTH hole to track"
+	(condition "A.Pad_Type == 'Through-hole' && B.Type == 'Track'")
+	(constraint hole_clearance (min 0.2mm)))
+
+(rule "Copper to board edge"
+	(condition "A.Type == 'Track' || A.Type == 'Zone'")
+	(constraint edge_clearance (min 0.2mm)))
+
+(rule "Silkscreen minimums"
+	(condition "A.Type == 'Text' && (A.Layer == 'F.Silkscreen' || A.Layer == 'B.Silkscreen')")
+	(constraint text_thickness (min 0.10mm))
+	(constraint text_height (min 1.0mm)))
+
+(rule "Silk to pad"
+	(condition "A.Type == 'Text' && B.Pad_Type == 'SMD'")
+	(constraint silk_clearance (min 0.15mm)))
