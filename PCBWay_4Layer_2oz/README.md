@@ -2,7 +2,7 @@
 
 KiCad project template for **PCBWay's 4-layer FR-4 2 oz** service. 2 oz outer copper, 1 oz inner, 1.6 mm, HASL with lead. Rules follow the PCBWay 70 µm outer column (7/8 mil track/space, 12 mil PTH ring, 5 mil mask bridge). (December 2026.)
 
-Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
+Files are in KiCad 10 format (KiCad 10.0 or newer required).
 
 ## Installation
 

@@ -2,7 +2,7 @@
 
 KiCad project template targeting Eurocircuits **pattern class 8** on the STANDARD pool (S + DZ + RF): 0.10 mm track/space, 0.10 mm OAR/IAR (EC), 0.20 mm IPI. Class 8 is finer than class 6 and costs more, but remains in the STANDARD pool. FR4 1.6 mm, ENIG, EU manufacturing. (December 2026.)
 
-Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
+Files are in KiCad 10 format (KiCad 10.0 or newer required).
 
 ## Installation
 

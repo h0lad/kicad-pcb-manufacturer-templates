@@ -2,7 +2,7 @@
 
 KiCad project template for **Multi-CB's 4L-H02 hybrid buildup**: Rogers 4350B 254 µm core / FR-4, 1.55 mm, 35 µm outer and 18 µm inner copper, HAL lead-free. Rules follow Multi-CB's Basic Design Rules (0.10 mm track/space, 0.20 mm drill, 0.40 mm via). (December 2026.)
 
-Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
+Files are in KiCad 10 format (KiCad 10.0 or newer required).
 
 ## Installation
 

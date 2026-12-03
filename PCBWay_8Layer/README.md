@@ -7,7 +7,7 @@ standard FR-4 8-layer board -- the pre-selected, no-surcharge options on
 stays inside the cheapest order without hitting an upcharge. Capability data:
 <https://www.pcbway.com/capabilities.html>. (December 2026.)
 
-Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
+Files are in KiCad 10 format (KiCad 10.0 or newer required).
 
 ## Installation
 

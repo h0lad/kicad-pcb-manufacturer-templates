@@ -6,7 +6,7 @@ rules that use LPKF's 0.10–0.15 mm microcutter for the fine tier and the
 0.20–0.50 mm universal cutter elsewhere. 0.10 mm structures require the 18 µm Cu
 stack; use the `LPKF_S63_35um` template for 35 µm Cu. (December 2026.)
 
-Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
+Files are in KiCad 10 format (KiCad 10.0 or newer required).
 
 ## Installation
 

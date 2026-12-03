@@ -6,7 +6,7 @@ adjusted to the 70 µm **lead-free HASL** rule set. Panasonic laminate, Peters E
 soldermask. Combines the coarser rules of both 70 µm copper and HASL — the most
 conservative 2-layer option AISLER offers. (December 2026.)
 
-Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
+Files are in KiCad 10 format (KiCad 10.0 or newer required).
 
 ## Installation
 

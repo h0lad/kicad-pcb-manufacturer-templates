@@ -2,7 +2,7 @@
 
 KiCad project template targeting Eurocircuits **pattern class 6 / drill class C** -- the pooled **"PCB proto"** / **"STANDARD pool"** envelope. FR4 1.55 mm, ENIG, EU manufacturing (HU/DE). Constraints keep the design inside the cheapest pooled order. Ref: <https://www.eurocircuits.com/de/technische-richtlinien/leitfaden-leiterplattendesign/klassifizierung/> (December 2026).
 
-Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
+Files are in KiCad 10 format (KiCad 10.0 or newer required).
 
 ## Installation
 

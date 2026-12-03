@@ -2,7 +2,7 @@
 
 KiCad project template matching **AISLER's 4-layer 70 µm copper, ENIG** design rules. 70 µm outer / 35 µm inner copper; outer features 175 µm, inner features 125 µm. The 1.6 mm stackup is variable (AISLER selects prepreg/core stock); confirm the build in the quote. (December 2026.)
 
-Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
+Files are in KiCad 10 format (KiCad 10.0 or newer required).
 
 ## Installation
 

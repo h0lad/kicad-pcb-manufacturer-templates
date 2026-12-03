@@ -2,7 +2,7 @@
 
 KiCad project template for **JLCPCB's 4-layer FR-4 2 oz copper** service. 2 oz outer copper, 0.5 oz inner (multilayer), 1.6 mm, HASL with lead. Rules follow the JLCPCB 2 oz column (0.16 mm 2-layer / 0.15 mm multilayer track/space, 0.254 mm PTH annular, 0.20 mm mask bridge). (December 2026.)
 
-Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
+Files are in KiCad 10 format (KiCad 10.0 or newer required).
 
 ## Installation
 

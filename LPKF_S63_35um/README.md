@@ -6,7 +6,7 @@ generous and tighten to a **0.15 mm RF end mill** pass on 35 µm Cu only where a
 fine-pitch part forces it. LPKF specifies the 0.10 mm microcutter for **18 µm Cu**;
 use the `LPKF_S63_18um` template for that stack. (December 2026.)
 
-Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
+Files are in KiCad 10 format (KiCad 10.0 or newer required).
 
 ## Installation
 

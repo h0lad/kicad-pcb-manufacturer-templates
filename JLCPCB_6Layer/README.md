@@ -7,7 +7,7 @@ Standard 6-layer **1.6 mm** FR-4, **JLC06161H-3313** stackup, **1oz outer /
 [order page](https://cart.jlcpcb.com/quote) for current specifications and
 pricing. Values pulled December 2026.
 
-Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
+Files are in KiCad 10 format (KiCad 10.0 or newer required).
 
 ## Installation
 

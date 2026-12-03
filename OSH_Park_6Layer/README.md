@@ -2,7 +2,7 @@
 
 KiCad project template for **OSH Park's 6-layer service**: 1.6 mm FR408HR, 1 oz outer / 0.5 oz inner copper, ENIG, purple SMOBC mask. Constraints follow OSH Park's published KiCad design-rule table (5 mil trace/space, 4 mil annular, 16 mil via, 8 mil drill). (December 2026.)
 
-Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
+Files are in KiCad 10 format (KiCad 10.0 or newer required).
 
 ## Installation
 

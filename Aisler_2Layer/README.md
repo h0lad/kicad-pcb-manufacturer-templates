@@ -7,7 +7,7 @@ laminate with **Peters Elpemer AS 2467 SM-DG** soldermask (Dk 3.7). Constraints
 match the published design-rules page so a design that passes DRC stays within
 AISLER's manufacturing capabilities. (December 2026.)
 
-Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
+Files are in KiCad 10 format (KiCad 10.0 or newer required).
 
 ## Installation
 

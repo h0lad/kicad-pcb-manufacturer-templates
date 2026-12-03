@@ -1,5 +1,8 @@
-(kicad_sch (version 20231120) (generator "eeschema") (generator_version "8.0")
-  (paper "A4")
-  (lib_symbols)
-  (symbol_instances)
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "972ed6be-6437-443b-9f6c-472cdf16922f")
+	(paper "A4")
+	(lib_symbols)
 )

@@ -5,7 +5,7 @@ KiCad project template for **Beta LAYOUT's PCB-POOL service**, an 8-layer FR4 bo
 target the "Abstaende und Breiten" ENIG-minimal column of the Beta specification
 page: <https://de.beta-layout.com/leiterplatten/infos/spezifikationen/>. (December 2026.)
 
-Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
+Files are in KiCad 10 format (KiCad 10.0 or newer required).
 
 ## Installation
 

@@ -2,7 +2,7 @@
 
 KiCad project template for **Multi-CB's 4L-01 defined buildup**: 1.6 mm FR-4, 35 µm copper on all layers, HAL lead-free. Rules follow Multi-CB's Basic Design Rules (0.10 mm track/space, 0.20 mm drill, 0.40 mm via). (December 2026.)
 
-Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
+Files are in KiCad 10 format (KiCad 10.0 or newer required).
 
 ## Installation
 
