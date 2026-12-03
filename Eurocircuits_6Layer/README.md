@@ -79,9 +79,8 @@ Pad = final hole + 0.35 mm is the class-6 floor (hole + 0.1 mm tool + 2×0.125 m
 ## Pattern / drill class
 
 STANDARD pool = pattern class 6, drill class C. Staying inside these keeps the
-board poolable (cheapest). TECH pool (class 8, 0.10 mm track/space) and On demand
-(class 9, 0.09 mm) exist but cost more and leave the pool -- loosen the rules
-only if you order those services.
+board poolable (cheapest). Class 8 (0.10 mm track/space) is also available in the
+STANDARD pool (S + DZ + RF) at a higher price; classes 9/10 are not offered.
 
 ## Not supported (pooled)
 

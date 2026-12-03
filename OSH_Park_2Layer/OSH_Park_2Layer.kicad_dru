@@ -1,0 +1,20 @@
+(version 1)
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+# OSH Park 2-layer rules -- docs.oshpark.com/design-tools/kicad/kicad-design-rules (2026-12)
+
+# OSH Park minimum annular ring (via ring is the global rule; PTH pads need the same)
+(rule "PTH pad annular ring"
+	(condition "A.Pad_Type == 'Through-hole'")
+	(constraint annular_width (min 0.127mm)))
+
+# OSH Park silkscreen minimum line width
+(rule "Silkscreen line width"
+	(condition "A.Type == 'Text' && (A.Layer == 'F.Silkscreen' || A.Layer == 'B.Silkscreen')")
+	(constraint text_thickness (min 0.127mm)))
+
+# Through-via service only
+(rule "No microvias"
+	(constraint disallow micro_via))
+(rule "No blind/buried vias"
+	(constraint disallow buried_via))

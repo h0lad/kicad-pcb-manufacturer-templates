@@ -1,0 +1,23 @@
+(version 1)
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+# AISLER 4-layer 70 um lead-free HASL -- community.aisler.net/t/4-layer-70-m-hasl-design-rules (2026-12)
+
+(rule "Max Drill Hole Size PTH"
+    (constraint hole_size (max 5.6mm))
+    (condition "A.Pad_Type == 'Through-hole'"))
+(rule "Disallow buried via"
+   (constraint disallow buried_via))
+(rule "Disallow micro via"
+   (constraint disallow micro_via))
+(rule "Disallow solder mask margin overrides"
+    (constraint assertion "A.Soldermask_Margin_Override == 0mm || A.Soldermask_Margin_Override == null")
+    (condition "A.Type == 'Pad'"))
+
+# The 70 um stack has 175 um outer features but 125 um inner features.
+(rule "Outer track width"
+    (layer outer)
+    (constraint track_width (min 0.175mm)))
+(rule "Outer copper spacing"
+    (layer outer)
+    (constraint clearance (min 0.175mm)))

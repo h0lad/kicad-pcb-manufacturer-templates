@@ -1,0 +1,52 @@
+(version 1)
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+# Eurocircuits STANDARD pool 6-layer, pattern class 8 / drill class C
+# eurocircuits.com/technical-guidelines classification
+
+# OAR (outer annular ring): EC 0.10 mm, measured from TOOLSIZE (+0.1 mm);
+# KiCad measures from the finished hole, so add 0.05 mm.
+(rule "PTH annular ring (OAR)"
+	(condition "A.Pad_Type == 'Through-hole'")
+	(constraint annular_width (min 0.15mm)))
+
+# IPI: hole edge to nearest copper (EC 0.20 from TOOLSIZE, +0.05 in KiCad)
+(rule "IPI hole to copper"
+	(condition "A.Type == 'Via' || A.Pad_Type == 'Through-hole'")
+	(constraint hole_clearance (min 0.25mm)))
+
+# EC drill spacing 0.25 between TOOLSIZE edges; both tools are +0.1 mm,
+# so the finished-hole spacing is 0.35 mm.
+(rule "Drill spacing"
+	(condition "(A.Type == 'Via' || A.Pad_Type == 'Through-hole') && (B.Type == 'Via' || B.Pad_Type == 'Through-hole')")
+	(constraint hole_to_hole (min 0.35mm)))
+
+# NPTH connected pads: recommend 0.30 mm annular ring
+(rule "NPTH annular ring"
+	(condition "A.Pad_Type == 'NPTH, mechanical'")
+	(constraint annular_width (min 0.3mm)))
+
+# Routed boards: 0.25 mm outer, 0.40 mm inner (V-cut: 0.45 mm)
+(rule "Copper to board edge, outer"
+	(layer outer)
+	(condition "A.Type == 'Track' || A.Type == 'Zone'")
+	(constraint edge_clearance (min 0.25mm)))
+(rule "Copper to board edge, inner"
+	(layer inner)
+	(condition "A.Type == 'Track' || A.Type == 'Zone'")
+	(constraint edge_clearance (min 0.4mm)))
+
+# IAR (inner annular ring): EC 0.10 mm (+0.05 tool)
+(rule "Inner annular ring (IAR)"
+	(layer inner)
+	(condition "A.Pad_Type == 'Through-hole'")
+	(constraint annular_width (min 0.15mm)))
+(rule "Inner track width"
+	(layer inner)
+	(constraint track_width (min 0.10mm)))
+
+# Silkscreen 0.10 mm line, 1.0 mm text; silk layers only
+(rule "Silkscreen minimums"
+	(condition "A.Type == 'Text' && (A.Layer == 'F.Silkscreen' || A.Layer == 'B.Silkscreen')")
+	(constraint text_thickness (min 0.10mm))
+	(constraint text_height (min 1.0mm)))

@@ -35,8 +35,9 @@ Beta lists this stackup under "Lagenaufbau Multilayer 4 Lagen 1,6 mm".
 ## Surface
 
 ENIG only: **Ni 4-8 um / Au 0.07 +/-0.01 um**. ENIG enables 0.10 mm track/space and
-0.10 mm via ring. Beta also offers HAL, but switching to HAL requires loosening
-minimum track/space to 0.30 mm and adjusting the DRC rules.
+0.10 mm via ring. Beta also offers HAL, but HAL uses coarser pads and rings
+(0.30 mm pad width, 0.30 mm via/component rings, 0.30 mm drill); see the HAL
+templates.
 
 ## Global DRC constraints (Board Setup → Constraints)
 
