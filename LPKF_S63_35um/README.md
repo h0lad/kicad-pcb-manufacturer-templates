@@ -1,4 +1,4 @@
-# LPKF ProtoMat S63 2-Layer KiCad Template
+# LPKF ProtoMat S63 2-Layer 35 µm Cu KiCad Template
 
 KiCad project template for **2-sided isolation milling** on an LPKF ProtoMat
 S63 -- bare copper, no post-processing, **tool-tiered** rules that keep routing
@@ -10,7 +10,7 @@ Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
 
 ## Installation
 
-Copy the `LPKF_S63/` directory into your user template path, then
+Copy the `LPKF_S63_35um/` directory into your user template path, then
 File → New Project from Template → User Templates:
 
 ```

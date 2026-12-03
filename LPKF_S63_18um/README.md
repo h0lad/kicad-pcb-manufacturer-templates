@@ -4,7 +4,7 @@ KiCad project template for **2-sided isolation milling** on an LPKF ProtoMat
 S63 with **18 µm Cu** laminate -- bare copper, no post-processing, **tool-tiered**
 rules that use LPKF's 0.10–0.15 mm microcutter for the fine tier and the
 0.20–0.50 mm universal cutter elsewhere. 0.10 mm structures require the 18 µm Cu
-stack; use the `LPKF_S63` template for 35 µm Cu. (December 2026.)
+stack; use the `LPKF_S63_35um` template for 35 µm Cu. (December 2026.)
 
 Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
 
@@ -34,7 +34,7 @@ gap equals the cutter width at its tip:
 Front-to-back registration ±0.02 mm, mechanical resolution 0.5 µm; LPKF's
 current datasheet lists ±0.001 mm repeatability, the S63 service manual lists
 ±5 µm repeat accuracy. **0.10 mm is the 18 µm Cu floor** with the microcutter; on
-35 µm Cu use the `LPKF_S63` template (0.15 mm floor).
+35 µm Cu use the `LPKF_S63_35um` template (0.15 mm floor).
 
 ## Design targets
 
@@ -60,7 +60,7 @@ Driver = what sets the value. `[dru]` = enforced in `.kicad_dru`.
 | No via in SMD pad `[dru]`     | blocked      | unplated                      |
 
 On 18 µm Cu, 0.10 mm is the fine-line floor with the microcutter. On 35 µm Cu
-use the `LPKF_S63` template, whose floor is 0.15 mm.
+use the `LPKF_S63_35um` template, whose floor is 0.15 mm.
 
 ## Custom rules (.kicad_dru)
 
