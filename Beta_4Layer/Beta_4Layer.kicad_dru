@@ -34,7 +34,6 @@
 
 # Silkscreen: line 0.1 mm, text height 1.0 mm; silk layers only
 (rule "Silkscreen minimums"
-	(layer outer)
 	(condition "A.Type == 'Text' && (A.Layer == 'F.Silkscreen' || A.Layer == 'B.Silkscreen')")
 	(constraint text_thickness (min 0.1mm))
 	(constraint text_height (min 1.0mm)))

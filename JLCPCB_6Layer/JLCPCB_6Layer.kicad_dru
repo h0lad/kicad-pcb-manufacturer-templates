@@ -40,7 +40,6 @@
 
 # Silk layers only; fab/comment text may be thinner
 (rule "Silkscreen text minimums"
-	(layer outer)
 	(condition "A.Type == 'Text' && (A.Layer == 'F.Silkscreen' || A.Layer == 'B.Silkscreen')")
 	(constraint text_thickness (min 0.15mm))
 	(constraint text_height (min 1.0mm)))
