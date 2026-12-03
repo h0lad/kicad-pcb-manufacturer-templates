@@ -1,12 +1,12 @@
-# Multi-CB 2-Layer (35 µm) KiCad Template
+# Multi-CB 6-Layer 6L-01 (1.6 mm) KiCad Template
 
-KiCad project template for **Multi-CB's standard 2-layer service**: 1.55 mm FR-4, 35 µm copper, HAL lead-free, green mask, white legend. Rules follow Multi-CB's Basic Design Rules (0.10 mm track/space, 0.20 mm drill, 0.40 mm via pad, 0.10 mm annular). (December 2026.)
+KiCad project template for **Multi-CB's 6L-01 defined buildup**: 1.6 mm FR-4, 35 µm copper on all layers, HAL lead-free. Rules follow Multi-CB's Basic Design Rules (0.10 mm track/space, 0.20 mm drill, 0.40 mm via). (December 2026.)
 
 Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
 
 ## Installation
 
-Copy the `MultiCB_2Layer/` directory into your user template path, then
+Copy the `Multi-CB_6L-01/` directory into your user template path, then
 File → New Project from Template → User Templates:
 
 ```
@@ -16,14 +16,22 @@ Windows: %USERPROFILE%\Documents\KiCad\10.0\template\
 
 Or copy/rename the project files directly.
 
-## Stackup (2-layer, 1.55 mm)
+## Stackup (6-layer, 1.6 mm)
 
-Standard 2-layer build: 1.55 mm FR-4 with 35 µm copper on both sides.
+Multi-CB defined buildup 6L-01: 2×2116 (230 µm), 300 µm cores, 3×2116 (340 µm, εr 4.25).
 
 | Ref  | Layer | Thickness | er |
 |------|-------|----------:|----|
 | TOP | Copper 35 µm | 0.035 mm |  |
-|  | FR-4 | 1.480 mm | 4.6 |
+|  | FR-4 2x2116 | 0.230 mm | 4.25 |
+| IN1 | Copper 35 µm | 0.035 mm |  |
+|  | FR-4 core | 0.300 mm | 4.5 |
+| IN2 | Copper 35 µm | 0.035 mm |  |
+|  | FR-4 3x2116 | 0.340 mm | 4.25 |
+| IN3 | Copper 35 µm | 0.035 mm |  |
+|  | FR-4 core | 0.300 mm | 4.5 |
+| IN4 | Copper 35 µm | 0.035 mm |  |
+|  | FR-4 2x2116 | 0.230 mm | 4.25 |
 | BOT | Copper 35 µm | 0.035 mm |  |
 
 ## Surface / material

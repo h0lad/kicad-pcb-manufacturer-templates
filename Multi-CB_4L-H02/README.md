@@ -6,7 +6,7 @@ Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
 
 ## Installation
 
-Copy the `MultiCB_4Layer_4L-H02/` directory into your user template path, then
+Copy the `Multi-CB_4L-H02/` directory into your user template path, then
 File → New Project from Template → User Templates:
 
 ```

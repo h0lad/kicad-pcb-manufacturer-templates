@@ -1,12 +1,12 @@
-# Multi-CB 4-Layer 4L-01 (1.6 mm) KiCad Template
+# Multi-CB 4-Layer 4L-H01 Hybrid Rogers 168 µm KiCad Template
 
-KiCad project template for **Multi-CB's 4L-01 defined buildup**: 1.6 mm FR-4, 35 µm copper on all layers, HAL lead-free. Rules follow Multi-CB's Basic Design Rules (0.10 mm track/space, 0.20 mm drill, 0.40 mm via). (December 2026.)
+KiCad project template for **Multi-CB's 4L-H01 hybrid buildup**: Rogers 4350B 168 µm core / FR-4, 1.55 mm, 35 µm outer and 18 µm inner copper, HAL lead-free. Rules follow Multi-CB's Basic Design Rules (0.10 mm track/space, 0.20 mm drill, 0.40 mm via). (December 2026.)
 
 Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
 
 ## Installation
 
-Copy the `MultiCB_4Layer_4L-01/` directory into your user template path, then
+Copy the `Multi-CB_4L-H01/` directory into your user template path, then
 File → New Project from Template → User Templates:
 
 ```
@@ -16,18 +16,20 @@ Windows: %USERPROFILE%\Documents\KiCad\10.0\template\
 
 Or copy/rename the project files directly.
 
-## Stackup (4-layer, 1.6 mm)
+## Stackup (4-layer, 1.55 mm)
 
-Multi-CB defined buildup 4L-01: 2× prepreg 1080 (140 µm, εr 4.00), 1200 µm FR-4 core (εr 4.60).
+Multi-CB hybrid 4L-H01: Rogers 4350B 168 µm cores (εr 3.48), FR-4 prepreg 1080+2116 (200 µm) and 710 µm FR-4 core.
 
 | Ref  | Layer | Thickness | er |
 |------|-------|----------:|----|
 | TOP | Copper 35 µm | 0.035 mm |  |
-|  | FR-4 2x1080 | 0.140 mm | 4.0 |
-| IN1 | Copper 35 µm | 0.035 mm |  |
-|  | FR-4 core | 1.200 mm | 4.6 |
-| IN2 | Copper 35 µm | 0.035 mm |  |
-|  | FR-4 2x1080 | 0.140 mm | 4.0 |
+|  | Rogers 4350B | 0.168 mm | 3.48 |
+| IN1 | Copper 18 µm | 0.018 mm |  |
+|  | FR-4 1080+2116 | 0.200 mm | 4.5 |
+|  | FR-4 core | 0.710 mm | 4.5 |
+|  | FR-4 1080+2116 | 0.200 mm | 4.5 |
+| IN2 | Copper 18 µm | 0.018 mm |  |
+|  | Rogers 4350B | 0.168 mm | 3.48 |
 | BOT | Copper 35 µm | 0.035 mm |  |
 
 ## Surface / material

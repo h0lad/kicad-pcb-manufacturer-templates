@@ -1,12 +1,12 @@
-# Multi-CB 8-Layer 8L-01 (1.7 mm) KiCad Template
+# Multi-CB 4-Layer 4L-02 (1.0 mm) KiCad Template
 
-KiCad project template for **Multi-CB's 8L-01 defined buildup**: 1.7 mm FR-4, 35 µm copper on all layers, HAL lead-free. Rules follow Multi-CB's Basic Design Rules (0.10 mm track/space, 0.20 mm drill, 0.40 mm via). (December 2026.)
+KiCad project template for **Multi-CB's 4L-02 defined buildup**: 1.0 mm FR-4, 35 µm copper on all layers, HAL lead-free. Rules follow Multi-CB's Basic Design Rules (0.10 mm track/space, 0.20 mm drill, 0.40 mm via). (December 2026.)
 
 Files are KiCad 8 format; KiCad 10 opens and migrates them on first save.
 
 ## Installation
 
-Copy the `MultiCB_8Layer_8L-01/` directory into your user template path, then
+Copy the `Multi-CB_4L-02/` directory into your user template path, then
 File → New Project from Template → User Templates:
 
 ```
@@ -16,26 +16,18 @@ Windows: %USERPROFILE%\Documents\KiCad\10.0\template\
 
 Or copy/rename the project files directly.
 
-## Stackup (8-layer, 1.7 mm)
+## Stackup (4-layer, 1.0 mm)
 
-Multi-CB defined buildup 8L-01: 2×1080 (140 µm), 200 µm cores, 1080+2116+1080 (255 µm) sandwiches; 1.7 mm nominal.
+Multi-CB defined buildup 4L-02: 2× prepreg 2116 (230 µm, εr 4.25), 400 µm FR-4 core (εr 4.50).
 
 | Ref  | Layer | Thickness | er |
 |------|-------|----------:|----|
 | TOP | Copper 35 µm | 0.035 mm |  |
-|  | FR-4 2x1080 | 0.140 mm | 4.0 |
+|  | FR-4 2x2116 | 0.230 mm | 4.25 |
 | IN1 | Copper 35 µm | 0.035 mm |  |
-|  | FR-4 core | 0.200 mm | 4.4 |
+|  | FR-4 core | 0.400 mm | 4.5 |
 | IN2 | Copper 35 µm | 0.035 mm |  |
-|  | FR-4 1080+2116+1080 | 0.255 mm | 4.1 |
-| IN3 | Copper 35 µm | 0.035 mm |  |
-|  | FR-4 core | 0.200 mm | 4.4 |
-| IN4 | Copper 35 µm | 0.035 mm |  |
-|  | FR-4 1080+2116+1080 | 0.255 mm | 4.1 |
-| IN5 | Copper 35 µm | 0.035 mm |  |
-|  | FR-4 core | 0.200 mm | 4.4 |
-| IN6 | Copper 35 µm | 0.035 mm |  |
-|  | FR-4 2x1080 | 0.140 mm | 4.0 |
+|  | FR-4 2x2116 | 0.230 mm | 4.25 |
 | BOT | Copper 35 µm | 0.035 mm |  |
 
 ## Surface / material
